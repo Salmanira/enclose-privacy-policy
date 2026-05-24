@@ -32,6 +32,6 @@ We may update our Privacy Policy from time to time. We will notify you of any ch
 ## 8. Contact Us
 If you have any questions, concerns, or suggestions regarding this Privacy Policy, please contact the developer:
 
-* **Developer:** Mohammad Salman
+* **Developer:** Mohammad Salman (oXvint Labs)
 * **Address:** Mau, Uttar Pradesh, India
 * **Email:** oxvint.labs@gmail.com
